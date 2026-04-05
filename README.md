@@ -5,7 +5,7 @@ Proyek ini adalah prototipe aplikasi web statis (HTML/JS) untuk mengumpulkan dan
 Pengembangan saat ini berfokus pada antarmuka (*frontend*) yang membuktikan bahwa sistem mampu mengakomodasi 8 parameter data alumni (termasuk sosial media, informasi pekerjaan, dan kontak) serta dilengkapi dengan sistem keamanan dasar berupa simulasi halaman *login*.
 
 ## Tautan Proyek
-- **Source Code (GitHub):** 
+- **Source Code (GitHub):** https://github.com/enno04/pelacakan-alumni-update.git
 - **Web Publish (Live Demo):** https://enno04.github.io/pelacakan-alumni-update/
 
 ## Akses Sistem (Login)
