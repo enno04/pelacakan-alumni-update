@@ -6,7 +6,7 @@ Pengembangan saat ini berfokus pada antarmuka (*frontend*) yang membuktikan bahw
 
 ## Tautan Proyek
 - **Source Code (GitHub):** 
-- **Web Publish (Live Demo):** 
+- **Web Publish (Live Demo):** https://enno04.github.io/pelacakan-alumni-update/
 
 ## Akses Sistem (Login)
 Untuk mengakses tabel data alumni, silakan gunakan kredensial berikut:
